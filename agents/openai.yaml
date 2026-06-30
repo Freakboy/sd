@@ -1,0 +1,4 @@
+interface:
+  display_name: "SD"
+  short_description: "Project scan and AST graph controller"
+  default_prompt: "Use $sd to initialize, scan, graph, and dialectically review this project before coding."
